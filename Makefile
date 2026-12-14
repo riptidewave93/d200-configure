@@ -1,10 +1,10 @@
 # Everything runs in containers (Node, and TinyGo for the WebAssembly part), so any host with
 # Docker (and CI) builds the same way.
 # DOCKER= uses the host's Node, Go and TinyGo instead: make test DOCKER=
-NODE_IMAGE ?= node:24.22.1-bookworm-slim
-GO_IMAGE ?= golang:1.27.3-bookworm
+NODE_IMAGE ?= node:24.24.0-bookworm-slim
+GO_IMAGE ?= golang:1.27.5-bookworm
 # TinyGo makes the WebAssembly part about a third smaller than Go does
-TINYGO_IMAGE ?= tinygo/tinygo:0.43.0
+TINYGO_IMAGE ?= tinygo/tinygo:0.45.0
 DOCKER ?= docker
 # d200-deck's source: the WebAssembly part is built from its Go packages. Locally, a
 # checkout next to this one; in CI, DECK_VERSION fetched by make deck-source.
