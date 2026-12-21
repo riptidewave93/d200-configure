@@ -5,18 +5,18 @@
   "type": "module",
   "devDependencies": {
     "@phosphor-icons/core": "2.1.1",
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
-    "@tsconfig/svelte": "5.0.8",
-    "@types/node": "24.19.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@tsconfig/svelte": "5.0.9",
+    "@types/node": "24.19.5",
     "@types/w3c-web-hid": "1.0.7",
     "@vscode/codicons": "0.0.46-24",
     "bootstrap-icons": "1.13.2",
     "emojibase-data": "18.0.0",
     "simple-icons": "16.35.0",
-    "svelte": "5.57.2",
-    "svelte-check": "4.7.7",
+    "svelte": "5.63.0",
+    "svelte-check": "4.8.1",
     "typescript": "6.0.3",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
   }
 }
